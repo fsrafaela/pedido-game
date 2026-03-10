@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+<meta charset="UTF-8">
+<title>Missão: Sobreviver com Você</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Escolha seu Sobrevivente</h1>
+
+<div id="characters">
+
+<button onclick="chooseCharacter('player1')">
+<img src="assets/player1.png" width="60"><br>
+Joel
+</button>
+
+<button onclick="chooseCharacter('player2')">
+<img src="assets/player2.png" width="60"><br>
+Ellie
+</button>
+
+</div>
+
+<div id="gameArea" class="hidden">
+
+<h2>Missão: Sobreviver Juntos</h2>
+
+<div id="hud">
+Progressão do Amor
+<div id="bar">
+<div id="progress"></div>
+</div>
+</div>
+
+<canvas id="game" width="900" height="500"></canvas>
+
+</div>
+
+<div id="final" class="hidden">
+
+<h2>Você chegou até o fim da jornada</h2>
+
+<p>Mesmo no fim do mundo...</p>
+<p>eu escolheria você.</p>
+
+<h1>Quer namorar comigo?</h1>
+
+<button class="yes">SIM ❤️</button>
+<button class="no">NÃO 😢</button>
+
+</div>
+
+<script src="game.js"></script>
+
+</body>
+</html>
